@@ -6,6 +6,10 @@ A beautiful, modern Todo List application built with React and Tailwind CSS, fea
 ![Vite](https://img.shields.io/badge/Vite-5.0.8-purple)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4.0-cyan)
 
+## 🌐 Live Demo
+
+👉 **[View Live Demo](https://todo-list-app-teal-chi.vercel.app/)** 👈
+
 ## ✨ Features
 
 - **➕ Add Tasks** - Quickly add new todos with an intuitive input field and button
